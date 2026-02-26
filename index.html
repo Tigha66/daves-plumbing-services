@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Plumber | Boiler & Heating Experts in London</title>
+  <meta name="description" content="Professional plumbing services in London. Emergency repairs, boiler installation, gas safe registered. Call now for same-day service.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand': '#2563eb',
+            'brand-dark': '#1d4ed8',
+            'accent': '#f59e0b',
+          },
+          fontFamily: {
+            'body': ['Inter', 'sans-serif'],
+            'heading': ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-heading { font-family: 'Poppins', sans-serif; }
+    
+    .hero {
+      background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+    }
+    
+    .hero-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+    
+    .gradient-text {
+      background: linear-gradient(135deg, #3b82f6, #60a5fa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .pulse-btn { animation: pulse 2s infinite; }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.4); }
+      50% { box-shadow: 0 0 0 15px rgba(37, 99, 235, 0); }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  
+  <!-- Header -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex justify-between items-center">
+        <a href="#" class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-brand rounded-xl flex items-center justify-center">
+            <i class="fas fa-wrench text-white text-xl"></i>
+          </div>
+          <div>
+            <span class="font-heading font-bold text-xl">Dave's Plumbing</span>
+            <p class="text-xs text-gray-500">Gas Safe Registered</p>
+          </div>
+        </a>
+        
+        <div class="hidden md:flex items-center gap-6">
+          <a href="#services" class="text-gray-600 hover:text-brand font-medium">Services</a>
+          <a href="#why-us" class="text-gray-600 hover:text-brand font-medium">Why Us</a>
+          <a href="#reviews" class="text-gray-600 hover:text-brand font-medium">Reviews</a>
+          <a href="#contact" class="bg-brand text-white px-6 py-2 rounded-full font-medium hover:bg-brand-dark transition">
+            Get Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero hero-pattern min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-6 py-20">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 bg-accent/20 text-accent px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <i class="fas fa-check-circle"></i> Gas Safe Registered
+          </div>
+          
+          <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+            Emergency Plumbing<br>
+            <span class="gradient-text">Services in London</span>
+          </h1>
+          
+          <p class="text-xl text-gray-300 mb-8">
+            Fast, reliable plumbing services. From emergency repairs to boiler installations. Same-day service available.
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="tel:+442088012345" class="pulse-btn bg-accent text-white px-8 py-4 rounded-full font-bold text-lg text-center hover:bg-amber-500 transition">
+              <i class="fas fa-phone mr-2"></i> Call Now: 020 8801 2345
+            </a>
+            <a href="#contact" class="bg-white text-gray-800 px-8 py-4 rounded-full font-bold text-lg text-center hover:bg-gray-100 transition">
+              Get Free Quote
+            </a>
+          </div>
+          
+          <!-- Stats -->
+          <div class="flex gap-8 mt-10">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-white">15+</div>
+              <div class="text-gray-400">Years Experience</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-white">500+</div>
+              <div class="text-gray-400">Jobs Done</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-white">5★</div>
+              <div class="text-gray-400">Rating</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-3xl p-8 shadow-2xl">
+          <h3 class="font-heading text-2xl font-bold mb-6">Get a Free Quote</h3>
+          <form class="space-y-4">
+            <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none">
+            <input type="tel" placeholder="Phone Number" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none">
+            <select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none">
+              <option>Select Service</option>
+              <option>Emergency Repair</option>
+              <option>Boiler Installation</option>
+              <option>Leak Detection</option>
+              <option>Bathroom Installation</option>
+              <option>Central Heating</option>
+              <option>Other</option>
+            </select>
+            <textarea placeholder="Describe your problem..." rows="3" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none"></textarea>
+            <button type="submit" class="w-full bg-brand text-white py-4 rounded-xl font-bold hover:bg-brand-dark transition">
+              Get Free Quote
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <span class="text-brand font-medium tracking-wider uppercase">Our Services</span>
+        <h2 class="font-heading text-4xl font-bold mt-2">What We Do</h2>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 rounded-3xl p-8 card-hover">
+          <div class="w-16 h-16 bg-brand/10 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-exclamation-triangle text-3xl text-brand"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold mb-3">Emergency Repairs</h3>
+          <p class="text-gray-600">Burst pipes, severe leaks, or overflowing toilets. We respond fast to any plumbing emergency.</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-3xl p-8 card-hover">
+          <div class="w-16 h-16 bg-brand/10 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-fire text-3xl text-brand"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold mb-3">Boiler Services</h3>
+          <p class="text-gray-600">Installation, repair, and servicing. Gas Safe registered engineers for all boiler needs.</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-3xl p-8 card-hover">
+          <div class="w-16 h-16 bg-brand/10 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-bath text-3xl text-brand"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold mb-3">Bathroom Installation</h3>
+          <p class="text-gray-600">Full bathroom refits, from design to installation. Transform your space with our experts.</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-3xl p-8 card-hover">
+          <div class="w-16 h-16 bg-brand/10 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-tint text-3xl text-brand"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold mb-3">Leak Detection</h3>
+          <p class="text-gray-600">Fast leak detection and repair. We find and fix leaks before they cause major damage.</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-3xl p-8 card-hover">
+          <div class="w-16 h-16 bg-brand/10 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-radiation text-3xl text-brand"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold mb-3">Central Heating</h3>
+          <p class="text-gray-600">New radiator installations, heating system repairs, and annual servicing.</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-3xl p-8 card-hover">
+          <div class="w-16 h-16 bg-brand/10 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-tools text-3xl text-brand"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold mb-3">General Plumbing</h3>
+          <p class="text-gray-600">All aspects of domestic plumbing. From tap repairs to complete pipework.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-accent font-medium tracking-wider uppercase">Why Choose Us</span>
+          <h2 class="font-heading text-4xl font-bold mt-2 mb-6">
+            London Most Trusted Plumbers
+          </h2>
+          <p class="text-gray-400 text-lg mb-8">
+            With over 15 years of experience, we've built a reputation for reliability, quality work, and fair prices.
+          </p>
+          
+          <div class="space-y-4">
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <i class="fas fa-check text-white text-sm"></i>
+              </div>
+              <div>
+                <h4 class="font-bold">Gas Safe Registered</h4>
+                <p class="text-gray-400">Fully certified for all gas work</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <i class="fas fa-check text-white text-sm"></i>
+              </div>
+              <div>
+                <h4 class="font-bold">Same-Day Service</h4>
+                <p class="text-gray-400">We respond fast to emergencies</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <i class="fas fa-check text-white text-sm"></i>
+              </div>
+              <div>
+                <h4 class="font-bold">Fixed Price Quotes</h4>
+                <p class="text-gray-400">No hidden costs, no surprises</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <i class="fas fa-check text-white text-sm"></i>
+              </div>
+              <div>
+                <h4 class="font-bold">Fully Insured</h4>
+                <p class="text-gray-400">£2 million public liability</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="relative">
+          <div class="bg-brand rounded-3xl p-8 text-center">
+            <div class="text-6xl font-bold text-white mb-2">24/7</div>
+            <div class="text-xl text-brand-light">Emergency Service</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <span class="text-brand font-medium tracking-wider uppercase">Reviews</span>
+        <h2 class="font-heading text-4xl font-bold mt-2">What Our Customers Say</h2>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-3xl p-8 shadow-lg card-hover">
+          <div class="flex text-accent mb-4">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="text-gray-600 mb-6">"Dave came out same day when our boiler broke. Fixed quickly and fairly priced. Highly recommend!"</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center">
+              <i class="fas fa-user text-gray-500"></i>
+            </div>
+            <div>
+              <div class="font-bold">John Smith</div>
+              <div class="text-sm text-gray-500">Tottenham</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-3xl p-8 shadow-lg card-hover">
+          <div class="flex text-accent mb-4">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="text-gray-600 mb-6">"Excellent service! Installed our new bathroom quickly and cleanly. Very professional."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center">
+              <i class="fas fa-user text-gray-500"></i>
+            </div>
+            <div>
+              <div class="font-bold">Sarah Johnson</div>
+              <div class="text-sm text-gray-500">Islington</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-3xl p-8 shadow-lg card-hover">
+          <div class="flex text-accent mb-4">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="text-gray-600 mb-6">"Fixed our leak same day. Arrived on time, work was tidy. Will use again!"</p>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center">
+              <i class="fas fa-user text-gray-500"></i>
+            </div>
+            <div>
+              <div class="font-bold">Mike Williams</div>
+              <div class="text-sm text-gray-500">Hackney</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <span class="text-brand font-medium tracking-wider uppercase">Contact Us</span>
+        <h2 class="font-heading text-4xl font-bold mt-2">Get Your Free Quote</h2>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-gray-50 rounded-3xl p-8">
+          <h3 class="font-heading text-xl font-bold mb-6">Get in Touch</h3>
+          <div class="space-y-4">
+            <p class="flex items-center gap-3">
+              <i class="fas fa-map-marker-alt text-brand w-6"></i>
+              12 Green Lane, Tottenham, London N17 9AA
+            </p>
+            <p class="flex items-center gap-3">
+              <i class="fas fa-phone text-brand w-6"></i>
+              <a href="tel:+442088012345" class="hover:text-brand">020 8801 2345</a>
+            </p>
+            <p class="flex items-center gap-3">
+              <i class="fas fa-envelope text-brand w-6"></i>
+              <a href="mailto:davesplumbing@btconnect.com" class="hover:text-brand">davesplumbing@btconnect.com</a>
+            </p>
+          </div>
+          
+          <h3 class="font-heading text-xl font-bold mt-8 mb-4">Opening Hours</h3>
+          <div class="space-y-2 text-gray-600">
+            <p class="flex justify-between"><span>Mon - Fri</span><span>8:00 AM - 6:00 PM</span></p>
+            <p class="flex justify-between"><span>Saturday</span><span>9:00 AM - 4:00 PM</span></p>
+            <p class="flex justify-between"><span>Sunday</span><span>Emergency Only</span></p>
+          </div>
+        </div>
+        
+        <div class="bg-gray-50 rounded-3xl p-8">
+          <form class="space-y-4">
+            <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none">
+            <input type="tel" placeholder="Phone Number" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none">
+            <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none">
+            <select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none">
+              <option>Select Service</option>
+              <option>Emergency Repair</option>
+              <option>Boiler Installation</option>
+              <option>Leak Detection</option>
+              <option>Bathroom Installation</option>
+              <option>Other</option>
+            </select>
+            <textarea placeholder="Describe your problem..." rows="4" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand focus:outline-none"></textarea>
+            <button type="submit" class="w-full bg-brand text-white py-4 rounded-xl font-bold hover:bg-brand-dark transition">
+              Request Quote
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-brand py-16">
+    <div class="max-w-4xl mx-auto px-6 text-center text-white">
+      <h2 class="font-heading text-3xl font-bold mb-4">Need a Plumber? We're Here to Help!</h2>
+      <p class="text-xl mb-8 opacity-90">Call now for a free quote. No job too big or small.</p>
+      <a href="tel:+442088012345" class="inline-block bg-white text-brand px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-lg">
+        <i class="fas fa-phone mr-2"></i> Call Now: 020 8801 2345
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-brand rounded-lg flex items-center justify-center">
+            <i class="fas fa-wrench text-white"></i>
+          </div>
+          <span class="font-heading font-bold text-xl">Dave's Plumbing</span>
+        </div>
+        
+        <div class="text-center text-gray-400">
+          <p>&copy; 2026 Dave's Plumbing. All rights reserved.</p>
+        </div>
+        
+        <div class="flex gap-4">
+          <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand transition">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand transition">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
